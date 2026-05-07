@@ -1,0 +1,36 @@
+# 法律RAG系统依赖文件
+
+# 核心向量数据库
+chromadb>=0.4.0
+
+# LangChain生态系统
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+langchain-text-splitters>=0.0.1
+
+# 嵌入模型
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# 可选：用于远程Chroma连接
+httpx>=0.24.0
+
+# 可选：用于文档处理
+PyPDF2>=3.0.0  # PDF文档处理
+python-docx>=0.8.11  # Word文档处理
+
+# 可选：用于Web界面
+fastapi>=0.100.0  # API框架
+uvicorn>=0.23.0  # ASGI服务器
+pydantic>=2.0.0  # 数据验证
+
+# 工具包
+tqdm>=4.65.0  # 进度条
+python-dotenv>=1.0.0  # 环境变量管理
+
+# 开发工具
+pytest>=7.0.0  # 测试框架
+black>=23.0.0  # 代码格式化
+flake8>=6.0.0  # 代码检查

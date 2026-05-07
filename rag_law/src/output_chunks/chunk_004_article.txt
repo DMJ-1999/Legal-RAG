@@ -1,0 +1,18 @@
+============================================================
+文档块 #4
+============================================================
+
+元数据:
+  chunk_type: article
+  article_number: 四
+  source: legal_text
+  chunk_index: 3
+  file_name: test_legal_document.docx
+  file_path: ..\text\test_legal_document.docx
+  file_size: 36851
+  file_type: docx
+
+------------------------------------------------------------
+
+内容:
+第四条 验证不同分块策略的效果。

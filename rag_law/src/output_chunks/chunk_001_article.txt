@@ -1,0 +1,18 @@
+============================================================
+文档块 #1
+============================================================
+
+元数据:
+  chunk_type: article
+  article_number: 一
+  source: legal_text
+  chunk_index: 0
+  file_name: test_legal_document.docx
+  file_path: ..\text\test_legal_document.docx
+  file_size: 36851
+  file_type: docx
+
+------------------------------------------------------------
+
+内容:
+第一条 为了测试Word文档处理功能，制定本测试文档。

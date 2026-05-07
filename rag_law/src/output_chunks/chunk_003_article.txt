@@ -1,0 +1,18 @@
+============================================================
+文档块 #3
+============================================================
+
+元数据:
+  chunk_type: article
+  article_number: 三
+  source: legal_text
+  chunk_index: 2
+  file_name: test_legal_document.docx
+  file_path: ..\text\test_legal_document.docx
+  file_size: 36851
+  file_type: docx
+
+------------------------------------------------------------
+
+内容:
+第三条 测试条款分块功能是否正常工作。
