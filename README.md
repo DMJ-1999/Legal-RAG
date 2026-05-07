@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
   <a href="https://docs.langchain.com/oss/python/langchain/overview">
     <picture>
@@ -82,3 +83,7 @@ LangChain helps developers build applications powered by LLMs through a standard
 - [Contributing Guide](https://docs.langchain.com/oss/python/contributing/overview) – Learn how to contribute to LangChain projects and find good first issues.
 - [Code of Conduct](https://github.com/langchain-ai/langchain/?tab=coc-ov-file) – Our community guidelines and standards for participation.
 - [LangChain Academy](https://academy.langchain.com/) – Comprehensive, free courses on LangChain libraries and products, made by the LangChain team.
+=======
+# Legal-RAG
+A Retrieval-Augmented Generation (RAG) system for the legal domain built on LangChain.
+>>>>>>> 6193cd01a3d8b47259778740f1c432f6e9171e10
